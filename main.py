@@ -21,6 +21,15 @@ against the kit's grade-local on the 4h edition):
   H23 gates (this dev window): first half +$28.79, second half +$4.59
   (both positive); hourly Sharpe 0.358 (> 0.3); largest 1-hour block
   27.2% of gross profit (< 50%).
+
+Official grade-local (kit, 2 Dec 2026, process driver):
+  net PnL 33.381071 USDC, 14 trades, win rate 0.500, max drawdown
+  0.012032678, exposure 0.688447617, per-bar Sharpe 0.044093089
+  (the H23 gate uses the hourly Sharpe, 0.358, not this per-bar figure),
+  fees 0.973551 USDC; at 2x fees net PnL 32.394506 USDC; 0 orders
+  rejected; guardrails met (trades ok, symbols ok, drawdown ok).
+  Baselines on this window: momentum +$29.67, buy-and-hold +$25.26,
+  rsi-bollinger -$14.90, adx-momentum -$40.00, ema-cross -$107.37.
   Cross-window: same code on window A (4h edition dev) +$36.18 with all
   H23 gates passing; on window B (29 Nov dev) -$4.91 — the known
   weakness of a slow trend core in a down-drift window with no rally
